@@ -13,6 +13,6 @@
   "author": "Sijan Tiwari",
   "license": "ISC",
   "dependencies": {
-    "joi": "^14.3.1"
+    "joi": "^18.2.1"
   }
 }
